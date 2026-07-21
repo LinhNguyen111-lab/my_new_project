@@ -1,2 +1,2 @@
 console.log('some login features')
-Here are some text to cause a conflict Version 2
+Here is the final text to resovle the conflict
